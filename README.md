@@ -86,7 +86,7 @@ RERANK_MODEL=cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
 
 ```bash
 conda activate maxbot
-cd D:\DS\MaxBot
+cd <путь к проекту>
 python bot.py
 ```
 
@@ -106,6 +106,6 @@ python bot.py
 
 ```bash
 conda activate maxbot
-cd D:\DS\MaxBot
+cd <путь к проекту>
 python -m DataFrame chat
 ```
